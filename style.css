@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    color: #c084fc;
+}
+
+.judul {
+    text-align: center;
+    margin-top: 20px;
+    color: #c084fc;
+    font-size: 25px;
+}
+
+/* Navbar */
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin: 10px;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    background: rgba(192, 132, 252, 0.2);
+    border-radius: 15px;
+}
+
+nav a:hover {
+    background: #c084fc;
+    color: black;
+}
+
+/* Main */
+main {
+    width: 80%;
+    margin: auto;
+}
+
+/* Card */
+.card-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Form */
+form {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    background: #c084fc;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+}
